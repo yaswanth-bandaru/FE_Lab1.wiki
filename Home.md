@@ -1,7 +1,6 @@
 # Data Creation
 
-`
-##### importing libraries
+`##### importing libraries
 
 from GoogleNews import GoogleNews
 from newspaper import Article
@@ -67,5 +66,5 @@ frames = [df_auto,df_bbc]
 df_final_news = pd.DataFrame(pd.concat(frames,ignore_index = True))
 
 ##### saving the dataframe to csv
-df_final_news = df_final_news.to_csv('Y:\\Masters_Content\\Feature_Engineering\\Lab1\\Data\dataset.csv')
-`
+df_final_news = df_final_news.to_csv('Y:\\Masters_Content\\Feature_Engineering\\Lab1\\Data\dataset.csv')`
+
