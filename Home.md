@@ -157,6 +157,7 @@ plt.figure(figsize=(12.8,6))
 sns.distplot(df['News_length']).set_title('News length distribution');
 `
 ![art_length](https://user-images.githubusercontent.com/30667531/132132351-98624dce-08c1-40c6-83d5-c6f2c53b7062.png)
+
 `
 ##### Let's remove from the 95% percentile onwards to better appreciate the histogram:
 
@@ -166,6 +167,7 @@ plt.figure(figsize=(12.8,6))
 sns.distplot(df_95['News_length']).set_title('News length distribution');
 `
 ![art_length_dist](https://user-images.githubusercontent.com/30667531/132132354-da816ef0-b773-4046-8005-d8a20eef1350.png)
+
 `
 ##### Let's now plot a boxplot:
 
