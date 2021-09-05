@@ -72,7 +72,7 @@ df_final_news = df_final_news.to_csv('Y:\\Masters_Content\\Feature_Engineering\\
 # EDA
 
 `
-# importing libraries
+##### importing libraries
 
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -81,7 +81,7 @@ import seaborn as sns
 sns.set_style("whitegrid")
 import altair as alt
 
-# Code for hiding warnings
+##### Code for hiding warnings
 import warnings
 warnings.filterwarnings("ignore")
 
